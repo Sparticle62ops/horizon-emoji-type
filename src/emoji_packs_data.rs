@@ -1,4 +1,66 @@
-name: Minecraft Emojis
+// Bundled default emoji packs, embedded as string constants so the package
+// archive stays within the allowed native package layout (no non-Rust files
+// under src/).
+
+pub const LETTERS_YAML: &str = r##"name: Letter Emojis
+description: Enclosed alphabet letters as emoji codes
+type: bundled
+emojis:
+  za: "ⓐ"
+  zb: "ⓑ"
+  zc: "ⓒ"
+  zd: "ⓓ"
+  ze: "ⓔ"
+  zf: "ⓕ"
+  zg: "ⓖ"
+  zh: "ⓗ"
+  zi: "ⓘ"
+  zj: "ⓙ"
+  zk: "ⓚ"
+  zl: "ⓛ"
+  zm: "ⓜ"
+  zn: "ⓝ"
+  zo: "ⓞ"
+  zp: "ⓟ"
+  zq: "ⓠ"
+  zr: "ⓡ"
+  zs: "ⓢ"
+  zt: "ⓣ"
+  zu: "ⓤ"
+  zv: "ⓥ"
+  zw: "ⓦ"
+  zx: "ⓧ"
+  zy: "ⓨ"
+  zz: "ⓩ"
+  za_: "Ⓐ"
+  zb_: "Ⓑ"
+  zc_: "Ⓒ"
+  zd_: "Ⓓ"
+  ze_: "Ⓔ"
+  zf_: "Ⓕ"
+  zg_: "Ⓖ"
+  zh_: "Ⓗ"
+  zi_: "Ⓘ"
+  zj_: "Ⓙ"
+  zk_: "Ⓚ"
+  zl_: "Ⓛ"
+  zm_: "Ⓜ"
+  zn_: "Ⓝ"
+  zo_: "Ⓞ"
+  zp_: "Ⓟ"
+  zq_: "Ⓠ"
+  zr_: "Ⓡ"
+  zs_: "Ⓢ"
+  zt_: "Ⓣ"
+  zu_: "Ⓤ"
+  zv_: "Ⓥ"
+  zw_: "Ⓦ"
+  zx_: "Ⓧ"
+  zy_: "Ⓨ"
+  zz_: "Ⓩ"
+"##;
+
+pub const MINECRAFT_YAML: &str = r##"name: Minecraft Emojis
 description: Various popular Minecraft emojis and symbols
 type: bundled
 emojis:
@@ -162,3 +224,43 @@ emojis:
   shade5: "░"
   shade6: "▒"
   shade7: "▓"
+"##;
+
+pub const TEXT_ART_FACES_YAML: &str = r##"name: Text Art Faces
+description: Collection of expressive ASCII-style text emoticons
+type: bundled
+emojis:
+  face_surprised: "(°_°)"
+  face_skeptical: "(ㆆ_ㆆ)"
+  face_wide_eyed: "(O_O)"
+  face_disapproving: "(ಠ_ಠ)"
+  face_cute_smile: "(｡◕‿‿◕｡)"
+  face_sly_smile: "(-‿-)"
+  face_happy: "(◠‿◠)"
+  face_flower_smile: "(✿◠‿◠)"
+  face_confused: "(°o•)"
+  bear_neutral: "ʕ·ᴥ·ʔ"
+  bear_hug: "ʕっ·ᴥ·ʔっ"
+  bear_love: "ʕ♥ᴥ♥ʔ"
+  bird_face: "(°v°)"
+  cat_face: "(°ᴥ°)"
+  dog_face: "(◕ᴥ◕ʋ)"
+  face_cheer1: "※\\(^o^)/※"
+  face_cheer2: "*(^_^)*"
+  face_cool1: "(⌐■_■)"
+  face_cool2: "(•_•) ( •_•)>⌐■-■ (⌐■_■)"
+  face_creep: "ԅ(≖‿≖ԅ)"
+  face_cry: "(╥﹏╥)"
+  face_dance1: "ᕕ(⌐■_■)ᕗ"
+  face_dance2: "ᕕ( ᐛ ) ᕗ"
+  face_table1: "(╯°□°)╯︵ ┻━┻"
+  face_table2: "┳━┳ノ(°_°ノ)"
+  face_table_minecraft: "(╯°□°)╯︵ ʇɟɐɹɔǝuᴉɯ"
+  face_table_mojang: "(╯°□°)╯︵ ƃuɐɾoɯ"
+  face_shrug: "¯\\_(ツ)_/¯"
+  face_shrug_confused: "¯\\(°_o)/¯"
+  face_gimme: "༼ つ◕_◕༽つ"
+  face_lol: "L(°O°L)"
+  face_zoidberg: "(V)(°,,,°)(V)"
+  face_fly: "─=≡Σ((つ•ω•)つ"
+"##;

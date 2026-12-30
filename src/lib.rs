@@ -30,6 +30,7 @@
 pub mod config;
 pub mod emoji;
 pub mod packs;
+pub mod emoji_packs_data;
 #[cfg(test)]
 pub mod tests;
 

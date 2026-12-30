@@ -192,11 +192,11 @@ fn clean(value: &str) -> String {
 /// three packs shipped in the mod's assets, copied into the packs folder
 /// when the file is not there yet; never overwritten.
 pub const BUNDLED_PACKS: &[(&str, &str)] = &[
-    ("letters.yaml", include_str!("emoji_packs/letters.yaml")),
-    ("minecraft.yaml", include_str!("emoji_packs/minecraft.yaml")),
+    ("letters.yaml", crate::emoji_packs_data::LETTERS_YAML),
+    ("minecraft.yaml", crate::emoji_packs_data::MINECRAFT_YAML),
     (
         "text_art_faces.yaml",
-        include_str!("emoji_packs/text_art_faces.yaml"),
+        crate::emoji_packs_data::TEXT_ART_FACES_YAML,
     ),
 ];
 
